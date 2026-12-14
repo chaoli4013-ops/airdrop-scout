@@ -1,0 +1,3674 @@
+{
+ "as_of": "2026-12-14",
+ "source": "https://api.llama.fi/protocols",
+ "count": 200,
+ "protocols": [
+  {
+   "name": "RocketSwap Anubis V2",
+   "slug": "rocketswap-anubis-v2",
+   "category": "Dexs",
+   "chains": [
+    "Anubis"
+   ],
+   "tvl_usd": 439268151,
+   "change_7d_pct": 3.728432955688149,
+   "implied_value_usd": 405183828,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1782858937
+  },
+  {
+   "name": "Sentora Curator",
+   "slug": "sentora-curator",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Ink",
+    "Solana",
+    "Tempo",
+    "Plasma"
+   ],
+   "tvl_usd": 2568355218,
+   "change_7d_pct": 2.4641094325455555,
+   "implied_value_usd": 401593368,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://sentora.com/",
+   "listed_at": 1759454399
+  },
+  {
+   "name": "Steakhouse Financial",
+   "slug": "steakhouse-financial",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Robinhood Chain",
+    "Arbitrum",
+    "Solana",
+    "X Layer"
+   ],
+   "tvl_usd": 2156570892,
+   "change_7d_pct": 6.110892416959899,
+   "implied_value_usd": 337205913,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.steakhouse.financial/",
+   "listed_at": 1747736199
+  },
+  {
+   "name": "Bittensor dTAO",
+   "slug": "bittensor-dtao",
+   "category": "Dexs",
+   "chains": [
+    "Bittensor"
+   ],
+   "tvl_usd": 252350306,
+   "change_7d_pct": -3.7218418375873625,
+   "implied_value_usd": 232769580,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://bittensor.com",
+   "listed_at": 1789784723
+  },
+  {
+   "name": "Gauntlet",
+   "slug": "gauntlet",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Binance",
+    "Ethereum",
+    "Arbitrum",
+    "Arc",
+    "X Layer"
+   ],
+   "tvl_usd": 1331580369,
+   "change_7d_pct": 2.834019295035091,
+   "implied_value_usd": 208208678,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.gauntlet.xyz",
+   "listed_at": 1747734127
+  },
+  {
+   "name": "Tydro",
+   "slug": "tydro",
+   "category": "Lending",
+   "chains": [
+    "Ink"
+   ],
+   "tvl_usd": 632564793,
+   "change_7d_pct": 24.3984973341623,
+   "implied_value_usd": 177409534,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://tydro.com/",
+   "listed_at": 1760580111
+  },
+  {
+   "name": "USDD",
+   "slug": "usdd",
+   "category": "CDP",
+   "chains": [
+    "Tron",
+    "Ethereum",
+    "Binance"
+   ],
+   "tvl_usd": 1005580830,
+   "change_7d_pct": 20.339531860123955,
+   "implied_value_usd": 170281096,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://usdd.io/",
+   "listed_at": 1741877201
+  },
+  {
+   "name": "Nonce Capital",
+   "slug": "nonce-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Optimism"
+   ],
+   "tvl_usd": 433470280,
+   "change_7d_pct": 1.9292974815578106,
+   "implied_value_usd": 67778315,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://nonce-capital.xyz/",
+   "listed_at": 1790804101
+  },
+  {
+   "name": "Defi Saver Asset Management",
+   "slug": "defi-saver-asset-management",
+   "category": "CDP Manager",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Optimism",
+    "Base"
+   ],
+   "tvl_usd": 413124561,
+   "change_7d_pct": 10.711352355540484,
+   "implied_value_usd": 64597016,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://defisaver.com/",
+   "listed_at": null
+  },
+  {
+   "name": "BitFi Basis",
+   "slug": "bitfi-basis",
+   "category": "Basis Trading",
+   "chains": [
+    "Binance",
+    "Ethereum",
+    "Pharos",
+    "Base",
+    "Solana",
+    "Bitlayer"
+   ],
+   "tvl_usd": 184816265,
+   "change_7d_pct": 9.952495779414988,
+   "implied_value_usd": 50198589,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.bitfi.one",
+   "listed_at": 1739530444
+  },
+  {
+   "name": "Polymarket International",
+   "slug": "polymarket-international",
+   "category": "Prediction Market",
+   "chains": [
+    "Polygon"
+   ],
+   "tvl_usd": 290599873,
+   "change_7d_pct": -2.626651565636706,
+   "implied_value_usd": 45438801,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://polymarket.com",
+   "listed_at": 1635250158
+  },
+  {
+   "name": "Galaxy Curation",
+   "slug": "galaxy-curation",
+   "category": "Risk Curators",
+   "chains": [
+    "Stable",
+    "Arc",
+    "Ethereum",
+    "Solana",
+    "Base",
+    "Robinhood Chain"
+   ],
+   "tvl_usd": 283947113,
+   "change_7d_pct": 108.21377728382419,
+   "implied_value_usd": 44398562,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.galaxy.com/",
+   "listed_at": 1779383281
+  },
+  {
+   "name": "CIAN Yield Layer",
+   "slug": "cian-yield-layer",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Mantle",
+    "Ethereum",
+    "Arbitrum",
+    "Optimism",
+    "Base",
+    "Binance"
+   ],
+   "tvl_usd": 254360353,
+   "change_7d_pct": 10.487370517676695,
+   "implied_value_usd": 41799312,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://yieldlayer.cian.app/vaults/0xB13aa2d0345b0439b064f26B82D8dCf3f508775d?chainId=1&utm_source=TPFDZE",
+   "listed_at": 1731945961
+  },
+  {
+   "name": "Veda",
+   "slug": "veda",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ink",
+    "Ethereum",
+    "Optimism",
+    "Monad",
+    "Plasma",
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 1260674237,
+   "change_7d_pct": 1.40881480452623,
+   "implied_value_usd": 37852685,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://veda.tech",
+   "listed_at": 1740088552
+  },
+  {
+   "name": "Nado Spot",
+   "slug": "nado-spot",
+   "category": "Dexs",
+   "chains": [
+    "Ink"
+   ],
+   "tvl_usd": 39465456,
+   "change_7d_pct": 1.2758780080503414,
+   "implied_value_usd": 36403195,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.nado.xyz?join=sP6or8A",
+   "listed_at": 1764868611
+  },
+  {
+   "name": "Curvance",
+   "slug": "curvance",
+   "category": "Lending",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 128274445,
+   "change_7d_pct": -0.2604909804773854,
+   "implied_value_usd": 35975935,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.curvance.com",
+   "listed_at": 1764287017
+  },
+  {
+   "name": "CommunityV3",
+   "slug": "communityv3",
+   "category": "Dexs",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 33740763,
+   "change_7d_pct": -7.034523542900985,
+   "implied_value_usd": 31122702,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "",
+   "listed_at": 1792430702
+  },
+  {
+   "name": "RockawayX",
+   "slug": "rockawayx",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Solana",
+    "Pharos",
+    "Monad",
+    "Hyperliquid L1",
+    "Base"
+   ],
+   "tvl_usd": 198223688,
+   "change_7d_pct": -5.403302185223382,
+   "implied_value_usd": 30994668,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://rockawayx.com/",
+   "listed_at": 1774551409
+  },
+  {
+   "name": "Project X",
+   "slug": "project-x",
+   "category": "Dexs",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 30947120,
+   "change_7d_pct": 1.287202456938104,
+   "implied_value_usd": 28545826,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.prjx.com",
+   "listed_at": 1752664531
+  },
+  {
+   "name": "Metric V1",
+   "slug": "metric-v1",
+   "category": "Dexs",
+   "chains": [
+    "Ethereum",
+    "Binance",
+    "Robinhood Chain",
+    "Base",
+    "Arbitrum",
+    "Elysium Kinetiq"
+   ],
+   "tvl_usd": 30663024,
+   "change_7d_pct": 3.994048769940406,
+   "implied_value_usd": 28283775,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.metric.xyz/",
+   "listed_at": 1791847187
+  },
+  {
+   "name": "Symbiotic",
+   "slug": "symbiotic",
+   "category": "Collateral Markets",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 178803381,
+   "change_7d_pct": 0.9448392971970634,
+   "implied_value_usd": 27958069,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://symbiotic.fi",
+   "listed_at": 1718109849
+  },
+  {
+   "name": "Theo Network thUSD",
+   "slug": "theo-network-thusd",
+   "category": "RWA",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 128452287,
+   "change_7d_pct": -1.7088447515834844,
+   "implied_value_usd": 26284031,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://app.theo.xyz/",
+   "listed_at": 1789001313
+  },
+  {
+   "name": "GTBTC",
+   "slug": "gtbtc",
+   "category": "Restaked BTC",
+   "chains": [
+    "Bitcoin"
+   ],
+   "tvl_usd": 164497042,
+   "change_7d_pct": 3.3906567833659267,
+   "implied_value_usd": 25721100,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.gate.com/staking/BTC",
+   "listed_at": 1762997847
+  },
+  {
+   "name": "Hyperithm",
+   "slug": "hyperithm",
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum",
+    "Arbitrum",
+    "Plasma",
+    "Solana",
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 153521894,
+   "change_7d_pct": 7.91069874535269,
+   "implied_value_usd": 24005003,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.hyperithm.com",
+   "listed_at": 1747734486
+  },
+  {
+   "name": "Avant avUSD",
+   "slug": "avant-avusd",
+   "category": "Basis Trading",
+   "chains": [
+    "Avalanche"
+   ],
+   "tvl_usd": 87723594,
+   "change_7d_pct": 8.652748646279676,
+   "implied_value_usd": 23826911,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.avantprotocol.com/products",
+   "listed_at": 1747939430
+  },
+  {
+   "name": "R25",
+   "slug": "r25",
+   "category": "RWA",
+   "chains": [
+    "Pharos",
+    "Sui"
+   ],
+   "tvl_usd": 110656509,
+   "change_7d_pct": -43.65241172710571,
+   "implied_value_usd": 22642642,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.r25.xyz/",
+   "listed_at": 1777489095
+  },
+  {
+   "name": "Lightning Network",
+   "slug": "lightning-network",
+   "category": "Payments",
+   "chains": [
+    "Bitcoin"
+   ],
+   "tvl_usd": 140446745,
+   "change_7d_pct": 0.816533014467467,
+   "implied_value_usd": 21960545,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://lightning.network/",
+   "listed_at": null
+  },
+  {
+   "name": "Valos",
+   "slug": "valos",
+   "category": "RWA",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 106918360,
+   "change_7d_pct": 0.15363156404335143,
+   "implied_value_usd": 21877738,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://valos.io/",
+   "listed_at": 1784854075
+  },
+  {
+   "name": "Ember",
+   "slug": "ember",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Sui",
+    "Base",
+    "Pharos",
+    "Monad",
+    "Arbitrum"
+   ],
+   "tvl_usd": 105729501,
+   "change_7d_pct": 3.5472681676719446,
+   "implied_value_usd": 21634473,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://ember.so/",
+   "listed_at": 1758144089
+  },
+  {
+   "name": "XRPL DEX",
+   "slug": "xrpl-dex",
+   "category": "Dexs",
+   "chains": [
+    "Ripple"
+   ],
+   "tvl_usd": 22906140,
+   "change_7d_pct": 2.525830748312856,
+   "implied_value_usd": 21128774,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://xrpl.org/",
+   "listed_at": 1721917627
+  },
+  {
+   "name": "Lofty",
+   "slug": "lofty",
+   "category": "RWA",
+   "chains": [
+    "Algorand"
+   ],
+   "tvl_usd": 101507315,
+   "change_7d_pct": 0.02602368155019974,
+   "implied_value_usd": 20770525,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.lofty.ai",
+   "listed_at": 1659609505
+  },
+  {
+   "name": "Stellar DeFi Hub",
+   "slug": "stellar-defi-hub",
+   "category": "Farm",
+   "chains": [
+    "Stellar"
+   ],
+   "tvl_usd": 127474085,
+   "change_7d_pct": 137.76305552733018,
+   "implied_value_usd": 19932113,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://stellardefihub.com/",
+   "listed_at": 1786733773
+  },
+  {
+   "name": "BisonFi",
+   "slug": "bisonfi",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 20086129,
+   "change_7d_pct": -0.9873649611904227,
+   "implied_value_usd": 18527577,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1787770747
+  },
+  {
+   "name": "Clearstar",
+   "slug": "clearstar",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Flare",
+    "Ethereum",
+    "Monad",
+    "Hyperliquid L1",
+    "Starknet"
+   ],
+   "tvl_usd": 117366024,
+   "change_7d_pct": 12.523400060569557,
+   "implied_value_usd": 18351596,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://clearstar.xyz",
+   "listed_at": 1747733862
+  },
+  {
+   "name": "Upshift",
+   "slug": "upshift",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Stellar",
+    "Flare",
+    "Monad",
+    "Avalanche",
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 604361264,
+   "change_7d_pct": 16.473698653453823,
+   "implied_value_usd": 18146398,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.upshift.finance",
+   "listed_at": 1733311923
+  },
+  {
+   "name": "Shift DeFi",
+   "slug": "shift-defi",
+   "category": "Yield",
+   "chains": [
+    "Ethereum",
+    "Base"
+   ],
+   "tvl_usd": 102983238,
+   "change_7d_pct": 32.602567633819234,
+   "implied_value_usd": 17276156,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://shiftdefi.com/",
+   "listed_at": 1790812641
+  },
+  {
+   "name": "3Jane Lending",
+   "slug": "3jane-lending",
+   "category": "Uncollateralized Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 109814070,
+   "change_7d_pct": 2.997216570026822,
+   "implied_value_usd": 17170756,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.3jane.xyz/",
+   "listed_at": 1756929047
+  },
+  {
+   "name": "Tori Finance",
+   "slug": "tori-finance",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 63056008,
+   "change_7d_pct": -12.807935042538304,
+   "implied_value_usd": 17126862,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://tori.finance/",
+   "listed_at": 1782275555
+  },
+  {
+   "name": "K3 Capital",
+   "slug": "k3-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum",
+    "Optimism",
+    "Base",
+    "Plasma",
+    "Arbitrum"
+   ],
+   "tvl_usd": 87350155,
+   "change_7d_pct": -13.276422930977176,
+   "implied_value_usd": 13658252,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://k3.capital",
+   "listed_at": 1747734980
+  },
+  {
+   "name": "Figure Markets Exchange",
+   "slug": "figure-markets-exchange",
+   "category": "OTC Marketplace",
+   "chains": [
+    "Provenance"
+   ],
+   "tvl_usd": 87246070,
+   "change_7d_pct": -41.9355886372815,
+   "implied_value_usd": 13641977,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.figuremarkets.com/crypto-exchange/",
+   "listed_at": 1753725971
+  },
+  {
+   "name": "Current",
+   "slug": "current",
+   "category": "Lending",
+   "chains": [
+    "Sui"
+   ],
+   "tvl_usd": 46603570,
+   "change_7d_pct": 23.138110111904098,
+   "implied_value_usd": 13070468,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.current.finance/",
+   "listed_at": 1774999941
+  },
+  {
+   "name": "Keyrock",
+   "slug": "keyrock",
+   "category": "Risk Curators",
+   "chains": [
+    "Arc",
+    "Ethereum"
+   ],
+   "tvl_usd": 82656864,
+   "change_7d_pct": 0.0293488733963585,
+   "implied_value_usd": 12924399,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://keyrock.com/",
+   "listed_at": 1788352418
+  },
+  {
+   "name": "Extended Perps",
+   "slug": "extended-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Arc",
+    "Ethereum",
+    "Starknet"
+   ],
+   "tvl_usd": 80921060,
+   "change_7d_pct": 7.073110975096682,
+   "implied_value_usd": 12652985,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.extended.exchange",
+   "listed_at": 1741703740
+  },
+  {
+   "name": "Axis",
+   "slug": "axis",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 45424859,
+   "change_7d_pct": -33.840015505576204,
+   "implied_value_usd": 12338004,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://axis.to",
+   "listed_at": 1787263751
+  },
+  {
+   "name": "Loopscale Lending",
+   "slug": "loopscale-lending",
+   "category": "Lending",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 43225523,
+   "change_7d_pct": -11.745041224983666,
+   "implied_value_usd": 12123058,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://loop.sl",
+   "listed_at": 1753201144
+  },
+  {
+   "name": "Flux Finance",
+   "slug": "flux-finance",
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 43216369,
+   "change_7d_pct": 0.0589280830282064,
+   "implied_value_usd": 12120491,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://fluxfinance.com",
+   "listed_at": 1676431956
+  },
+  {
+   "name": "Agni Finance",
+   "slug": "agni-finance",
+   "category": "Dexs",
+   "chains": [
+    "Mantle"
+   ],
+   "tvl_usd": 12706367,
+   "change_7d_pct": 11.301590549784635,
+   "implied_value_usd": 11720436,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://agni.finance/",
+   "listed_at": 1689931370
+  },
+  {
+   "name": "Re7 Labs",
+   "slug": "re7-labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "World Chain",
+    "Solana",
+    "Base",
+    "Optimism",
+    "Starknet"
+   ],
+   "tvl_usd": 70685664,
+   "change_7d_pct": 107.32255074155316,
+   "implied_value_usd": 11052558,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.re7labs.xyz",
+   "listed_at": 1747735814
+  },
+  {
+   "name": "Circle Gateway",
+   "slug": "circle-gateway",
+   "category": "Cross Chain Bridge",
+   "chains": [
+    "Ethereum",
+    "Arc"
+   ],
+   "tvl_usd": 69518093,
+   "change_7d_pct": -9.60088540831444,
+   "implied_value_usd": 10869994,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.circle.com/gateway",
+   "listed_at": 1782778325
+  },
+  {
+   "name": "Gami Labs",
+   "slug": "gami-labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Stellar",
+    "Ethereum",
+    "Base",
+    "Flare",
+    "Avalanche",
+    "Robinhood Chain"
+   ],
+   "tvl_usd": 69110221,
+   "change_7d_pct": 7.594431309161706,
+   "implied_value_usd": 10806218,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://gamilabs.io/",
+   "listed_at": 1780082008
+  },
+  {
+   "name": "Armitage by Wintermute",
+   "slug": "armitage-by-wintermute",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Base"
+   ],
+   "tvl_usd": 68837187,
+   "change_7d_pct": 7.770396088857524,
+   "implied_value_usd": 10763526,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://armitage.wintermute.com",
+   "listed_at": 1779310578
+  },
+  {
+   "name": "Polymarket Perps",
+   "slug": "polymarket-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Polygon"
+   ],
+   "tvl_usd": 68621059,
+   "change_7d_pct": null,
+   "implied_value_usd": 10729732,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://polymarket.com",
+   "listed_at": 1788799737
+  },
+  {
+   "name": "FstSwap",
+   "slug": "fstswap",
+   "category": "Dexs",
+   "chains": [
+    "Binance"
+   ],
+   "tvl_usd": 11298800,
+   "change_7d_pct": 0.699889387471714,
+   "implied_value_usd": 10422087,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1663680968
+  },
+  {
+   "name": "Project 0 Lending",
+   "slug": "project-0-lending",
+   "category": "Lending",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 35960466,
+   "change_7d_pct": -3.3099506155265743,
+   "implied_value_usd": 10085496,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.0.xyz",
+   "listed_at": 1766538865
+  },
+  {
+   "name": "Fira",
+   "slug": "fira",
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 34483233,
+   "change_7d_pct": 1.8762511416862395,
+   "implied_value_usd": 9671190,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.fira.money/",
+   "listed_at": 1769555834
+  },
+  {
+   "name": "Stellar DEX",
+   "slug": "stellar-dex",
+   "category": "Dexs",
+   "chains": [
+    "Stellar"
+   ],
+   "tvl_usd": 10462909,
+   "change_7d_pct": -0.5981317579135208,
+   "implied_value_usd": 9651056,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools",
+   "listed_at": 1749018753
+  },
+  {
+   "name": "USDCx",
+   "slug": "usdcx",
+   "category": "Stablecoin Wrapper",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 61555468,
+   "change_7d_pct": -1.8670819966642114,
+   "implied_value_usd": 9624941,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.circle.com/xreserve",
+   "listed_at": 1782415477
+  },
+  {
+   "name": "Aegis YUSD",
+   "slug": "aegis-yusd",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum",
+    "Binance"
+   ],
+   "tvl_usd": 34199597,
+   "change_7d_pct": -0.7528708345118815,
+   "implied_value_usd": 9289072,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://app.aegis.im",
+   "listed_at": 1744284096
+  },
+  {
+   "name": "Figure Markets Prime",
+   "slug": "figure-markets-prime",
+   "category": "Lending",
+   "chains": [
+    "Provenance"
+   ],
+   "tvl_usd": 30031387,
+   "change_7d_pct": 244.81165850592419,
+   "implied_value_usd": 8422623,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.figure.com/crypto-backed-loan/",
+   "listed_at": 1753725971
+  },
+  {
+   "name": "Drakewell USDdw",
+   "slug": "drakewell-usddw",
+   "category": "Basis Trading",
+   "chains": [
+    "Arbitrum",
+    "Ethereum",
+    "Aleo"
+   ],
+   "tvl_usd": 30874845,
+   "change_7d_pct": 3.6018961983736375,
+   "implied_value_usd": 8386024,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://drakewell.fi",
+   "listed_at": 1790950132
+  },
+  {
+   "name": "b14g",
+   "slug": "b14g",
+   "category": "Restaking",
+   "chains": [
+    "Bitcoin",
+    "CORE",
+    "Babylon Genesis"
+   ],
+   "tvl_usd": 104532740,
+   "change_7d_pct": 3.3249024165042442,
+   "implied_value_usd": 8197921,
+   "peer_multiple": 0.078,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.b14g.xyz/",
+   "listed_at": 1734725715
+  },
+  {
+   "name": "AZverse Perps",
+   "slug": "azverse-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Arbitrum",
+    "Binance",
+    "Ethereum",
+    "Bitcoin",
+    "Berachain"
+   ],
+   "tvl_usd": 52102612,
+   "change_7d_pct": -0.21907922444361816,
+   "implied_value_usd": 8146873,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1785473347
+  },
+  {
+   "name": "Temple",
+   "slug": "temple",
+   "category": "Dexs",
+   "chains": [
+    "Canton"
+   ],
+   "tvl_usd": 8825917,
+   "change_7d_pct": 9.648883377711599,
+   "implied_value_usd": 8141084,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://templedigitalgroup.com/",
+   "listed_at": 1786409658
+  },
+  {
+   "name": "Arcus Perps",
+   "slug": "arcus-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Robinhood Chain"
+   ],
+   "tvl_usd": 49979517,
+   "change_7d_pct": -0.811685087341246,
+   "implied_value_usd": 7814901,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://arcus.xyz/",
+   "listed_at": 1783703427
+  },
+  {
+   "name": "Tessera V",
+   "slug": "tessera-v",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 8454249,
+   "change_7d_pct": -1.8401532812749366,
+   "implied_value_usd": 7798255,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1787964881
+  },
+  {
+   "name": "Arrakis Modular",
+   "slug": "arrakis-modular",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Arbitrum",
+    "Plasma",
+    "Robinhood Chain",
+    "Binance"
+   ],
+   "tvl_usd": 47454982,
+   "change_7d_pct": 1.0728038684997756,
+   "implied_value_usd": 7420160,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://arrakis.finance/",
+   "listed_at": 1729682594
+  },
+  {
+   "name": "Icarus CL",
+   "slug": "icarus-cl",
+   "category": "Dexs",
+   "chains": [
+    "RISE"
+   ],
+   "tvl_usd": 7985552,
+   "change_7d_pct": -0.1092811212914313,
+   "implied_value_usd": 7365926,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://icarus.finance",
+   "listed_at": 1787334447
+  },
+  {
+   "name": "Manifest Trade",
+   "slug": "manifest-trade",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 7973540,
+   "change_7d_pct": -10.231309339224879,
+   "implied_value_usd": 7354846,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://manifest.trade/",
+   "listed_at": 1731495426
+  },
+  {
+   "name": "3F",
+   "slug": "3f",
+   "category": "Leveraged Farming",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 45543467,
+   "change_7d_pct": 1.4090325014030327,
+   "implied_value_usd": 7121271,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.3f.xyz/",
+   "listed_at": 1779748015
+  },
+  {
+   "name": "Manta CeDeFi",
+   "slug": "manta-cedefi",
+   "category": "Basis Trading",
+   "chains": [
+    "Manta"
+   ],
+   "tvl_usd": 26196066,
+   "change_7d_pct": 0.10614428041574797,
+   "implied_value_usd": 7115205,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://cedefi.manta.network",
+   "listed_at": 1716458267
+  },
+  {
+   "name": "Exponent Yield Exchange",
+   "slug": "exponent-yield-exchange",
+   "category": "Yield",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 41856082,
+   "change_7d_pct": -4.267964474755232,
+   "implied_value_usd": 7021649,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.exponent.finance/",
+   "listed_at": 1738617871
+  },
+  {
+   "name": "Yuzu Money",
+   "slug": "yuzu-money",
+   "category": "Yield",
+   "chains": [
+    "Plasma",
+    "Ethereum",
+    "Monad"
+   ],
+   "tvl_usd": 40400098,
+   "change_7d_pct": -3.0121209185404467,
+   "implied_value_usd": 6777398,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.yuzu.money",
+   "listed_at": 1763085858
+  },
+  {
+   "name": "BulbaSwap V3",
+   "slug": "bulbaswap-v3",
+   "category": "Dexs",
+   "chains": [
+    "Morph"
+   ],
+   "tvl_usd": 7074042,
+   "change_7d_pct": -0.0580347455578476,
+   "implied_value_usd": 6525143,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://bulbaswap.io",
+   "listed_at": 1730321388
+  },
+  {
+   "name": "SolvBTC LSTs",
+   "slug": "solvbtc-lsts",
+   "category": "Restaked BTC",
+   "chains": [
+    "Ethereum",
+    "Bitcoin"
+   ],
+   "tvl_usd": 41518348,
+   "change_7d_pct": -3.0775773779199085,
+   "implied_value_usd": 6491895,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://solv.finance",
+   "listed_at": 1728477201
+  },
+  {
+   "name": "Noon",
+   "slug": "noon",
+   "category": "Yield",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Sui",
+    "Berachain",
+    "Starknet",
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 38554805,
+   "change_7d_pct": 1.7431263584128658,
+   "implied_value_usd": 6467837,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.noon.capital",
+   "listed_at": 1738617865
+  },
+  {
+   "name": "Byreal",
+   "slug": "byreal",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 6854701,
+   "change_7d_pct": -0.3116759830880653,
+   "implied_value_usd": 6322821,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.byreal.io/",
+   "listed_at": 1751248379
+  },
+  {
+   "name": "Tulipa Capital",
+   "slug": "tulipa-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Avalanche",
+    "Berachain",
+    "Binance",
+    "BOB"
+   ],
+   "tvl_usd": 39828363,
+   "change_7d_pct": 1.545712534370594,
+   "implied_value_usd": 6227646,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.tulipa.capital",
+   "listed_at": 1747736624
+  },
+  {
+   "name": "Fluxion Network",
+   "slug": "fluxion-network",
+   "category": "Dexs",
+   "chains": [
+    "Mantle"
+   ],
+   "tvl_usd": 6630800,
+   "change_7d_pct": 0.9934266526935573,
+   "implied_value_usd": 6116293,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.fluxion.network/",
+   "listed_at": 1767466189
+  },
+  {
+   "name": "Firelight",
+   "slug": "firelight",
+   "category": "Insurance",
+   "chains": [
+    "Flare"
+   ],
+   "tvl_usd": 38166278,
+   "change_7d_pct": 4.355660383312426,
+   "implied_value_usd": 5967759,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://firelight.finance/",
+   "listed_at": 1765253551
+  },
+  {
+   "name": "Rysk V12",
+   "slug": "rysk-v12",
+   "category": "Options Vault",
+   "chains": [
+    "Hyperliquid L1",
+    "Ethereum"
+   ],
+   "tvl_usd": 38164208,
+   "change_7d_pct": -6.411957570201039,
+   "implied_value_usd": 5967435,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.rysk.finance",
+   "listed_at": 1752225071
+  },
+  {
+   "name": "Liminal Basis",
+   "slug": "liminal-basis",
+   "category": "Basis Trading",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 21444927,
+   "change_7d_pct": -1.3280787974420747,
+   "implied_value_usd": 5824731,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://liminal.money",
+   "listed_at": 1753556072
+  },
+  {
+   "name": "Mezo Earn",
+   "slug": "mezo-earn",
+   "category": "Governance Incentives",
+   "chains": [
+    "Mezo"
+   ],
+   "tvl_usd": 37173524,
+   "change_7d_pct": 1.68163739365788,
+   "implied_value_usd": 5812530,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://mezo.org/earn/lock",
+   "listed_at": 1778549638
+  },
+  {
+   "name": "marginfi Lending",
+   "slug": "marginfi-lending",
+   "category": "Lending",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 20492008,
+   "change_7d_pct": -5.567991310331564,
+   "implied_value_usd": 5747202,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1677103747
+  },
+  {
+   "name": "40 Acres",
+   "slug": "40-acres",
+   "category": "Lending",
+   "chains": [
+    "Base",
+    "Avalanche",
+    "Optimism"
+   ],
+   "tvl_usd": 20091309,
+   "change_7d_pct": 5.364372261176015,
+   "implied_value_usd": 5634822,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.40acres.finance/",
+   "listed_at": 1744906971
+  },
+  {
+   "name": "Templar Lending",
+   "slug": "templar-lending",
+   "category": "Lending",
+   "chains": [
+    "Stellar",
+    "Ethereum",
+    "Bitcoin",
+    "Near",
+    "Zcash",
+    "Ripple"
+   ],
+   "tvl_usd": 20062322,
+   "change_7d_pct": -13.1039384466835,
+   "implied_value_usd": 5626692,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.templarfi.org/",
+   "listed_at": 1755011603
+  },
+  {
+   "name": "Tempo Stablecoin Dex",
+   "slug": "tempo-stablecoin-dex",
+   "category": "Dexs",
+   "chains": [
+    "Tempo"
+   ],
+   "tvl_usd": 6018097,
+   "change_7d_pct": -19.758092775981112,
+   "implied_value_usd": 5551132,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://tempo.xyz/",
+   "listed_at": 1775162827
+  },
+  {
+   "name": "Katana DEX",
+   "slug": "katana-dex",
+   "category": "Dexs",
+   "chains": [
+    "Ronin"
+   ],
+   "tvl_usd": 5987440,
+   "change_7d_pct": 0.6617571506069737,
+   "implied_value_usd": 5522854,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.roninchain.com/swap#/swap",
+   "listed_at": 1636260169
+  },
+  {
+   "name": "Zircuit Staking",
+   "slug": "zircuit-staking",
+   "category": "Farm",
+   "chains": [
+    "Ethereum",
+    "Zircuit"
+   ],
+   "tvl_usd": 35292591,
+   "change_7d_pct": 2.99406781563232,
+   "implied_value_usd": 5518423,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://app.zircuit.com/liquidity-hub",
+   "listed_at": 1709594345
+  },
+  {
+   "name": "SyncSwap",
+   "slug": "syncswap",
+   "category": "Dexs",
+   "chains": [
+    "zkSync Era",
+    "Linea",
+    "Scroll",
+    "Sophon"
+   ],
+   "tvl_usd": 5961907,
+   "change_7d_pct": 0.2974564402254458,
+   "implied_value_usd": 5499302,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://syncswap.xyz/",
+   "listed_at": 1679883857
+  },
+  {
+   "name": "Privacy Pools V1",
+   "slug": "privacy-pools-v1",
+   "category": "Privacy",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Optimism"
+   ],
+   "tvl_usd": 7755748,
+   "change_7d_pct": -2.0250977137091866,
+   "implied_value_usd": 5336719,
+   "peer_multiple": 0.688,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://privacypools.com/",
+   "listed_at": 1743456615
+  },
+  {
+   "name": "Mystic Finance Lending",
+   "slug": "mystic-finance-lending",
+   "category": "Lending",
+   "chains": [
+    "Flare",
+    "Citrea",
+    "Plume Mainnet"
+   ],
+   "tvl_usd": 18949108,
+   "change_7d_pct": 7.876875139694889,
+   "implied_value_usd": 5314479,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.mysticfinance.xyz/",
+   "listed_at": 1744213581
+  },
+  {
+   "name": "Scorch",
+   "slug": "scorch",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 5736580,
+   "change_7d_pct": 0.21730638992801232,
+   "implied_value_usd": 5291459,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": " ",
+   "listed_at": 1787892632
+  },
+  {
+   "name": "Bucket Protocol V2",
+   "slug": "bucket-protocol-v2",
+   "category": "CDP",
+   "chains": [
+    "Sui"
+   ],
+   "tvl_usd": 30084120,
+   "change_7d_pct": 27.584671309237876,
+   "implied_value_usd": 5094326,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://bucketprotocol.io",
+   "listed_at": 1757358307
+  },
+  {
+   "name": "MetalX Swap",
+   "slug": "metalx-swap",
+   "category": "Dexs",
+   "chains": [
+    "Proton"
+   ],
+   "tvl_usd": 5491193,
+   "change_7d_pct": -8.724381027164725,
+   "implied_value_usd": 5065112,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.metalx.com/swap",
+   "listed_at": 1649097710
+  },
+  {
+   "name": "Mellow Core",
+   "slug": "mellow-core",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Robinhood Chain",
+    "RSK",
+    "Mezo",
+    "Monad"
+   ],
+   "tvl_usd": 165019050,
+   "change_7d_pct": -0.8246590158643556,
+   "implied_value_usd": 4954820,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.mellow.finance/vaults",
+   "listed_at": 1769604099
+  },
+  {
+   "name": "Vishwa",
+   "slug": "vishwa",
+   "category": "Anchor BTC",
+   "chains": [
+    "Bitcoin",
+    "Sui"
+   ],
+   "tvl_usd": 31648888,
+   "change_7d_pct": 2.5571928677719455,
+   "implied_value_usd": 4948686,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.vishwalab.com/",
+   "listed_at": 1758557154
+  },
+  {
+   "name": "Native Credit Pool",
+   "slug": "native-credit-pool",
+   "category": "Lending",
+   "chains": [
+    "Morph",
+    "Ethereum",
+    "Binance",
+    "Arbitrum",
+    "Base",
+    "Robinhood Chain"
+   ],
+   "tvl_usd": 17130348,
+   "change_7d_pct": -1.072243683372136,
+   "implied_value_usd": 4804388,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://native.org",
+   "listed_at": 1716459034
+  },
+  {
+   "name": "UltraYield Curator",
+   "slug": "ultrayield-curator",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Hyperliquid L1",
+    "Etherlink",
+    "Base",
+    "Monad",
+    "Plasma"
+   ],
+   "tvl_usd": 29897905,
+   "change_7d_pct": -4.632449068826034,
+   "implied_value_usd": 4674899,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://ultrayield.app/",
+   "listed_at": 1761342069
+  },
+  {
+   "name": "PotatoSwap V2",
+   "slug": "potatoswap-v2",
+   "category": "Dexs",
+   "chains": [
+    "X Layer"
+   ],
+   "tvl_usd": 5014300,
+   "change_7d_pct": 9.940487120333728,
+   "implied_value_usd": 4625223,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://potatoswap.finance",
+   "listed_at": 1713867184
+  },
+  {
+   "name": "Ethena Pay",
+   "slug": "ethena-pay",
+   "category": "Crypto Card Issuer",
+   "chains": [
+    "Avalanche"
+   ],
+   "tvl_usd": 29504385,
+   "change_7d_pct": 21.1881012514404,
+   "implied_value_usd": 4613367,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://pay.ethena.fi/",
+   "listed_at": 1790691952
+  },
+  {
+   "name": "Plasma One",
+   "slug": "plasma-one",
+   "category": "Crypto Card Issuer",
+   "chains": [
+    "Plasma"
+   ],
+   "tvl_usd": 29279218,
+   "change_7d_pct": 0.02364113062691331,
+   "implied_value_usd": 4578159,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.plasma.to/one",
+   "listed_at": null
+  },
+  {
+   "name": "Lagoon",
+   "slug": "lagoon",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Base",
+    "Binance",
+    "Avalanche",
+    "Plasma"
+   ],
+   "tvl_usd": 150358309,
+   "change_7d_pct": 3.4150935143132415,
+   "implied_value_usd": 4514620,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://lagoon.finance",
+   "listed_at": 1734930934
+  },
+  {
+   "name": "Gamma Research",
+   "slug": "gamma-research",
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Solana",
+    "Ethereum"
+   ],
+   "tvl_usd": 28609522,
+   "change_7d_pct": 19.715072566795698,
+   "implied_value_usd": 4473444,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://gammaresearch.xyz/",
+   "listed_at": 1788411085
+  },
+  {
+   "name": "Aera V3",
+   "slug": "aera-v3",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Morph",
+    "Arbitrum",
+    "Optimism"
+   ],
+   "tvl_usd": 140892706,
+   "change_7d_pct": 1.2922852161541698,
+   "implied_value_usd": 4230409,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.aera.finance",
+   "listed_at": 1751553171
+  },
+  {
+   "name": "FermiSwap",
+   "slug": "fermiswap",
+   "category": "Dexs",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 4567704,
+   "change_7d_pct": 1.8616681772906531,
+   "implied_value_usd": 4213280,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": " ",
+   "listed_at": 1787593565
+  },
+  {
+   "name": "Phoenix Perp",
+   "slug": "phoenix-perp",
+   "category": "Derivatives",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 26863735,
+   "change_7d_pct": 5.32339654448522,
+   "implied_value_usd": 4200469,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://phoenix.trade",
+   "listed_at": 1774726043
+  },
+  {
+   "name": "Anemoy Capital",
+   "slug": "anemoy-capital",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Celo"
+   ],
+   "tvl_usd": 20332090,
+   "change_7d_pct": -26.745596416204236,
+   "implied_value_usd": 4160372,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.anemoy.io",
+   "listed_at": 1733763997
+  },
+  {
+   "name": "Stellar AMM",
+   "slug": "stellar-amm",
+   "category": "Dexs",
+   "chains": [
+    "Stellar"
+   ],
+   "tvl_usd": 4435699,
+   "change_7d_pct": -5.216090485167385,
+   "implied_value_usd": 4091518,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://developers.stellar.org/docs/learn/fundamentals/liquidity-on-stellar-sdex-liquidity-pools#automated-market-makers-amms",
+   "listed_at": 1779129257
+  },
+  {
+   "name": "ZeroFi",
+   "slug": "zerofi",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 4301759,
+   "change_7d_pct": null,
+   "implied_value_usd": 3967971,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": null
+  },
+  {
+   "name": "Verus Market",
+   "slug": "verus-market",
+   "category": "Dexs",
+   "chains": [
+    "Verus"
+   ],
+   "tvl_usd": 4212473,
+   "change_7d_pct": 38.78063067922841,
+   "implied_value_usd": 3885613,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://eth.verusbridge.io/",
+   "listed_at": 1736335147
+  },
+  {
+   "name": "Dano Finance",
+   "slug": "dano-finance",
+   "category": "Dexs",
+   "chains": [
+    "Cardano"
+   ],
+   "tvl_usd": 4192364,
+   "change_7d_pct": -0.8024215697694359,
+   "implied_value_usd": 3867064,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://dano.finance/",
+   "listed_at": 1693321887
+  },
+  {
+   "name": "August Digital",
+   "slug": "august-digital",
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum"
+   ],
+   "tvl_usd": 24157679,
+   "change_7d_pct": -12.1947430818864,
+   "implied_value_usd": 3777345,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://augustdigital.io/",
+   "listed_at": 1788369763
+  },
+  {
+   "name": "Extended Spot",
+   "slug": "extended-spot",
+   "category": "Dexs",
+   "chains": [
+    "Arc",
+    "Starknet"
+   ],
+   "tvl_usd": 3965491,
+   "change_7d_pct": 18.607750693726246,
+   "implied_value_usd": 3657795,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.extended.exchange",
+   "listed_at": 1782411305
+  },
+  {
+   "name": "DOOAR V2",
+   "slug": "dooar-v2",
+   "category": "Dexs",
+   "chains": [
+    "Solana",
+    "Binance"
+   ],
+   "tvl_usd": 3944096,
+   "change_7d_pct": -1.6660670495576682,
+   "implied_value_usd": 3638060,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://beta.dooar.com/swap",
+   "listed_at": 1663940265
+  },
+  {
+   "name": "Apex Omni",
+   "slug": "apex-omni",
+   "category": "Derivatives",
+   "chains": [
+    "Arbitrum",
+    "Ethereum",
+    "Base",
+    "Binance",
+    "Mantle"
+   ],
+   "tvl_usd": 22891099,
+   "change_7d_pct": -3.3200340506196255,
+   "implied_value_usd": 3579300,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://omni.apex.exchange",
+   "listed_at": 1719488031
+  },
+  {
+   "name": "Vesu",
+   "slug": "vesu",
+   "category": "Lending",
+   "chains": [
+    "Starknet"
+   ],
+   "tvl_usd": 12723910,
+   "change_7d_pct": -10.936262901883993,
+   "implied_value_usd": 3568556,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.vesu.xyz",
+   "listed_at": 1720781277
+  },
+  {
+   "name": "Origami Finance",
+   "slug": "origami-finance",
+   "category": "Leveraged Farming",
+   "chains": [
+    "Ethereum",
+    "Plasma",
+    "Berachain"
+   ],
+   "tvl_usd": 22381842,
+   "change_7d_pct": 19.117966882646,
+   "implied_value_usd": 3499671,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1715612691
+  },
+  {
+   "name": "MetalX Dex",
+   "slug": "metalx-dex",
+   "category": "Dexs",
+   "chains": [
+    "Proton"
+   ],
+   "tvl_usd": 3769580,
+   "change_7d_pct": -6.380723746223509,
+   "implied_value_usd": 3477085,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.metalx.com/dex",
+   "listed_at": 1677755490
+  },
+  {
+   "name": "Kipseli",
+   "slug": "kipseli",
+   "category": "Dexs",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Binance",
+    "Robinhood Chain"
+   ],
+   "tvl_usd": 3568030,
+   "change_7d_pct": 0.6986490209152549,
+   "implied_value_usd": 3291175,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1787770597
+  },
+  {
+   "name": "InitiaDEX",
+   "slug": "initiadex",
+   "category": "Dexs",
+   "chains": [
+    "Initia"
+   ],
+   "tvl_usd": 3566655,
+   "change_7d_pct": 55.10410471608023,
+   "implied_value_usd": 3289906,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.initia.xyz/swap",
+   "listed_at": 1746530574
+  },
+  {
+   "name": "Waterline",
+   "slug": "waterline",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 20967666,
+   "change_7d_pct": 6.912772101895399,
+   "implied_value_usd": 3278548,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.waterline.build",
+   "listed_at": 1788459467
+  },
+  {
+   "name": "Flex",
+   "slug": "flex",
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 11658925,
+   "change_7d_pct": 54.94176559458282,
+   "implied_value_usd": 3269870,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://flexmeow.com/",
+   "listed_at": 1779301261
+  },
+  {
+   "name": "GoonFi",
+   "slug": "goonfi",
+   "category": "Dexs",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 3538631,
+   "change_7d_pct": -1.1562948382498632,
+   "implied_value_usd": 3264056,
+   "peer_multiple": 0.922,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1788202309
+  },
+  {
+   "name": "vfat.io",
+   "slug": "vfat.io",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Hyperliquid L1",
+    "Robinhood Chain",
+    "Arbitrum",
+    "Binance"
+   ],
+   "tvl_usd": 19045453,
+   "change_7d_pct": 2.831322309044083,
+   "implied_value_usd": 3129760,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://vfat.io/yield",
+   "listed_at": 1715694889
+  },
+  {
+   "name": "BounceBit Prime",
+   "slug": "bouncebit-prime",
+   "category": "Basis Trading",
+   "chains": [
+    "Binance",
+    "Ethereum"
+   ],
+   "tvl_usd": 11447464,
+   "change_7d_pct": 0.019055976926750873,
+   "implied_value_usd": 3109286,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://prime.bouncebit.io/",
+   "listed_at": 1762794529
+  },
+  {
+   "name": "Lulo",
+   "slug": "lulo",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 18801513,
+   "change_7d_pct": -3.7387477623585568,
+   "implied_value_usd": 3089673,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://lulo.fi/",
+   "listed_at": 1723917455
+  },
+  {
+   "name": "RISEx",
+   "slug": "risex",
+   "category": "Derivatives",
+   "chains": [
+    "RISE"
+   ],
+   "tvl_usd": 19461590,
+   "change_7d_pct": -4.705559664933062,
+   "implied_value_usd": 3043055,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.rise.trade/en",
+   "listed_at": 1778097214
+  },
+  {
+   "name": "Decibel",
+   "slug": "decibel",
+   "category": "Derivatives",
+   "chains": [
+    "Aptos"
+   ],
+   "tvl_usd": 19428555,
+   "change_7d_pct": -32.99871467944013,
+   "implied_value_usd": 3037889,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.decibel.trade/trade",
+   "listed_at": 1772105985
+  },
+  {
+   "name": "Bitlayer YBTC Family",
+   "slug": "bitlayer-ybtc-family",
+   "category": "Anchor BTC",
+   "chains": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "tvl_usd": 18985138,
+   "change_7d_pct": 2.5561826652931785,
+   "implied_value_usd": 2968556,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.bitlayer.org/bridge",
+   "listed_at": 1732201855
+  },
+  {
+   "name": "Paimon",
+   "slug": "paimon",
+   "category": "RWA",
+   "chains": [
+    "Binance"
+   ],
+   "tvl_usd": 14171171,
+   "change_7d_pct": 0.14169650164139114,
+   "implied_value_usd": 2899719,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://paimon.finance/",
+   "listed_at": 1771346975
+  },
+  {
+   "name": "DeFindex",
+   "slug": "defindex",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Stellar"
+   ],
+   "tvl_usd": 17207254,
+   "change_7d_pct": -1.4422264196260102,
+   "implied_value_usd": 2827687,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.defindex.io/",
+   "listed_at": 1770802799
+  },
+  {
+   "name": "Y10K Capital",
+   "slug": "y10k-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Monad",
+    "Sei"
+   ],
+   "tvl_usd": 17768691,
+   "change_7d_pct": -8.581654010567988,
+   "implied_value_usd": 2778350,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.y10k.capital/",
+   "listed_at": 1784152457
+  },
+  {
+   "name": "Exponent Risk Tranching",
+   "slug": "exponent-risk-tranching",
+   "category": "Yield",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 15596751,
+   "change_7d_pct": -12.077452192200425,
+   "implied_value_usd": 2616464,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.exponent.finance/",
+   "listed_at": 1784137159
+  },
+  {
+   "name": "NEMO Trading",
+   "slug": "nemo-trading",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 16729055,
+   "change_7d_pct": -8.415533880789397,
+   "implied_value_usd": 2615790,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://nemo.trading/",
+   "listed_at": 1789785107
+  },
+  {
+   "name": "GMX Solana",
+   "slug": "gmx-solana",
+   "category": "Derivatives",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 16522689,
+   "change_7d_pct": -13.345210832432173,
+   "implied_value_usd": 2583522,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://gmtrade.xyz",
+   "listed_at": 1769159885
+  },
+  {
+   "name": "NUVA",
+   "slug": "nuva",
+   "category": "Yield",
+   "chains": [
+    "Provenance",
+    "Ethereum"
+   ],
+   "tvl_usd": 15395570,
+   "change_7d_pct": 0.18236183205675616,
+   "implied_value_usd": 2582714,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://nuva.finance",
+   "listed_at": 1783401021
+  },
+  {
+   "name": "Katana Pre-Launch",
+   "slug": "katana-pre-launch",
+   "category": "Farm",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 16437329,
+   "change_7d_pct": 0.35920241668560493,
+   "implied_value_usd": 2570175,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://app.katana.network/",
+   "listed_at": 1750619365
+  },
+  {
+   "name": "Zoo Finance",
+   "slug": "zoo-finance",
+   "category": "Yield",
+   "chains": [
+    "Binance",
+    "Story",
+    "Sei",
+    "Arbitrum",
+    "Base",
+    "Berachain"
+   ],
+   "tvl_usd": 15194318,
+   "change_7d_pct": 3.307713362741538,
+   "implied_value_usd": 2548953,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://zoofi.io",
+   "listed_at": 1739186083
+  },
+  {
+   "name": "Defa By InvoiceMate",
+   "slug": "defa-by-invoicemate",
+   "category": "RWA",
+   "chains": [
+    "Starknet",
+    "Stellar",
+    "ZIGChain"
+   ],
+   "tvl_usd": 12338586,
+   "change_7d_pct": 0.004520048527737686,
+   "implied_value_usd": 2524733,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://imdefa.com/",
+   "listed_at": 1772047122
+  },
+  {
+   "name": "Hakutora",
+   "slug": "hakutora",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 15779315,
+   "change_7d_pct": -0.4723669127222365,
+   "implied_value_usd": 2467287,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://hakutora.xyz",
+   "listed_at": 1747734346
+  },
+  {
+   "name": "Twyne",
+   "slug": "twyne",
+   "category": "Lending",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 8725655,
+   "change_7d_pct": 557.9306187107755,
+   "implied_value_usd": 2447203,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://twyne.xyz/",
+   "listed_at": 1770851974
+  },
+  {
+   "name": "Chain Fusion",
+   "slug": "chain-fusion",
+   "category": "Decentralized BTC",
+   "chains": [
+    "Bitcoin",
+    "Ethereum"
+   ],
+   "tvl_usd": 15556633,
+   "change_7d_pct": 3.289796857282141,
+   "implied_value_usd": 2432468,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://dashboard.internetcomputer.org/chain-fusion",
+   "listed_at": 1703183604
+  },
+  {
+   "name": "Hyperbeat Earn",
+   "slug": "hyperbeat-earn",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 14755524,
+   "change_7d_pct": -7.3456358450916355,
+   "implied_value_usd": 2424791,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.hyperbeat.org",
+   "listed_at": 1745849227
+  },
+  {
+   "name": "DAMM Capital",
+   "slug": "damm-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Arbitrum",
+    "Ethereum"
+   ],
+   "tvl_usd": 14236263,
+   "change_7d_pct": 0.8689118482197813,
+   "implied_value_usd": 2226012,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://dammcap.finance/",
+   "listed_at": 1789082655
+  },
+  {
+   "name": "RockSolid Network",
+   "slug": "rocksolid-network",
+   "category": "Yield",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 13219951,
+   "change_7d_pct": 8.727503688705667,
+   "implied_value_usd": 2217739,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://rocksolid.network/",
+   "listed_at": 1762370739
+  },
+  {
+   "name": "9Summits",
+   "slug": "9summits",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Avalanche",
+    "Unichain"
+   ],
+   "tvl_usd": 13953736,
+   "change_7d_pct": 21.598382551991804,
+   "implied_value_usd": 2181835,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://9summits.io",
+   "listed_at": 1747733002
+  },
+  {
+   "name": "Syntropia",
+   "slug": "syntropia",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 13198347,
+   "change_7d_pct": 0.08048217819889203,
+   "implied_value_usd": 2168899,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://syntropia.ai/",
+   "listed_at": 1760493151
+  },
+  {
+   "name": "Felix CDP",
+   "slug": "felix-cdp",
+   "category": "CDP",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 12381416,
+   "change_7d_pct": -7.172117587899251,
+   "implied_value_usd": 2096620,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.usefelix.xyz?ref=4BF702FF",
+   "listed_at": 1744135586
+  },
+  {
+   "name": "Allez Labs",
+   "slug": "allez-labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 13085920,
+   "change_7d_pct": -3.3828126026667604,
+   "implied_value_usd": 2046142,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1796950151
+  },
+  {
+   "name": "STRATO CDP",
+   "slug": "strato-cdp",
+   "category": "CDP",
+   "chains": [
+    "Strato"
+   ],
+   "tvl_usd": 12041753,
+   "change_7d_pct": -1.3355896025534832,
+   "implied_value_usd": 2039103,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.strato.nexus/",
+   "listed_at": 1778867007
+  },
+  {
+   "name": "Goose",
+   "slug": "goose",
+   "category": "CeDeFi",
+   "chains": [
+    "Binance",
+    "Op_Bnb",
+    "Arbitrum",
+    "Ethereum"
+   ],
+   "tvl_usd": 12803623,
+   "change_7d_pct": 0.02181622757883872,
+   "implied_value_usd": 2002001,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1731610472
+  },
+  {
+   "name": "Flowdesk",
+   "slug": "flowdesk",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 12628999,
+   "change_7d_pct": 2.963968850798821,
+   "implied_value_usd": 1974697,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.flowdesk.co/",
+   "listed_at": 1788312645
+  },
+  {
+   "name": "Hylo Protocol",
+   "slug": "hylo-protocol",
+   "category": "Dual-Token Stablecoin",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 12434261,
+   "change_7d_pct": -44.57341098428322,
+   "implied_value_usd": 1944247,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://hylo.so",
+   "listed_at": 1753802383
+  },
+  {
+   "name": "Binaryx Platform",
+   "slug": "binaryx-platform",
+   "category": "RWA",
+   "chains": [
+    "Polygon"
+   ],
+   "tvl_usd": 9011077,
+   "change_7d_pct": 0.026485848002536727,
+   "implied_value_usd": 1843855,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.binaryx.com",
+   "listed_at": 1706795799
+  },
+  {
+   "name": "RIF ON CHAIN",
+   "slug": "rif-on-chain",
+   "category": "Dual-Token Stablecoin",
+   "chains": [
+    "RSK"
+   ],
+   "tvl_usd": 11366653,
+   "change_7d_pct": 22.902838751121152,
+   "implied_value_usd": 1777314,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://rifonchain.com/",
+   "listed_at": 1705099381
+  },
+  {
+   "name": "BEND",
+   "slug": "bend",
+   "category": "Lending",
+   "chains": [
+    "Berachain"
+   ],
+   "tvl_usd": 6032649,
+   "change_7d_pct": -9.795538769312415,
+   "implied_value_usd": 1691921,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://bend.berachain.com",
+   "listed_at": 1761111893
+  },
+  {
+   "name": "YieldFi",
+   "slug": "yieldfi",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Arbitrum",
+    "Plume Mainnet",
+    "Sonic",
+    "Binance"
+   ],
+   "tvl_usd": 10070893,
+   "change_7d_pct": 0.5248771825972369,
+   "implied_value_usd": 1654961,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://yield.fi/",
+   "listed_at": 1736184965
+  },
+  {
+   "name": "IPOR Fusion",
+   "slug": "ipor-fusion",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Arbitrum",
+    "Hyperliquid L1",
+    "Katana",
+    "Unichain"
+   ],
+   "tvl_usd": 54747326,
+   "change_7d_pct": 10.456715171092128,
+   "implied_value_usd": 1643829,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.ipor.io/fusion",
+   "listed_at": 1726236262
+  },
+  {
+   "name": "Granite",
+   "slug": "granite",
+   "category": "Lending",
+   "chains": [
+    "Stacks"
+   ],
+   "tvl_usd": 5808377,
+   "change_7d_pct": 0.9330308194424219,
+   "implied_value_usd": 1629021,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1749019047
+  },
+  {
+   "name": "Monolith Market",
+   "slug": "monolith-market",
+   "category": "CDP",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 9567537,
+   "change_7d_pct": -1.0690967661549848,
+   "implied_value_usd": 1620129,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://monolith.market",
+   "listed_at": 1778171359
+  },
+  {
+   "name": "Reya Perps",
+   "slug": "reya-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Reya Network"
+   ],
+   "tvl_usd": 9898164,
+   "change_7d_pct": 1.8828123911835064,
+   "implied_value_usd": 1547698,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.reya.xyz",
+   "listed_at": 1723560145
+  },
+  {
+   "name": "Swan DAO",
+   "slug": "swan-dao",
+   "category": "CDP",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 9086003,
+   "change_7d_pct": 2.283870077788279,
+   "implied_value_usd": 1538588,
+   "peer_multiple": 0.169,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.swanusd.com/",
+   "listed_at": 1794505952
+  },
+  {
+   "name": "Vena Finance",
+   "slug": "vena-finance",
+   "category": "Lending",
+   "chains": [
+    "Fluent"
+   ],
+   "tvl_usd": 5473018,
+   "change_7d_pct": 0.09919430468126222,
+   "implied_value_usd": 1534966,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://vena.finance",
+   "listed_at": 1779301095
+  },
+  {
+   "name": "SuperEarn",
+   "slug": "superearn",
+   "category": "Yield",
+   "chains": [
+    "Klaytn"
+   ],
+   "tvl_usd": 8874875,
+   "change_7d_pct": 5.082020619940948,
+   "implied_value_usd": 1488822,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://superearn.io/",
+   "listed_at": 1767124578
+  },
+  {
+   "name": "Mezzanine",
+   "slug": "mezzanine",
+   "category": "Yield",
+   "chains": [
+    "Ethereum",
+    "Solana"
+   ],
+   "tvl_usd": 8833397,
+   "change_7d_pct": 34.730902690413075,
+   "implied_value_usd": 1481864,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://mezz.finance/",
+   "listed_at": 1793138534
+  },
+  {
+   "name": "TheDeep",
+   "slug": "thedeep",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Ink",
+    "Base",
+    "Flow",
+    "Celo",
+    "Binance",
+    "Katana"
+   ],
+   "tvl_usd": 9450946,
+   "change_7d_pct": 11.409590437407275,
+   "implied_value_usd": 1477770,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.thedeep.ink/",
+   "listed_at": 1752861093
+  },
+  {
+   "name": "Steer Protocol",
+   "slug": "steer-protocol",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Binance",
+    "Katana",
+    "Flare",
+    "Base",
+    "Ethereum",
+    "Bittensor EVM"
+   ],
+   "tvl_usd": 9342842,
+   "change_7d_pct": -9.064914666692886,
+   "implied_value_usd": 1460866,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.steer.finance",
+   "listed_at": 1685437944
+  },
+  {
+   "name": "Snuggle",
+   "slug": "snuggle",
+   "category": "Liquidity Manager",
+   "chains": [
+    "Base",
+    "Robinhood Chain",
+    "Arbitrum"
+   ],
+   "tvl_usd": 9016856,
+   "change_7d_pct": 8.205630571353822,
+   "implied_value_usd": 1409894,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://snuggle.fi/",
+   "listed_at": 1771028559
+  },
+  {
+   "name": "Templar Precept",
+   "slug": "templar-precept",
+   "category": "Lending",
+   "chains": [
+    "Stellar"
+   ],
+   "tvl_usd": 5010835,
+   "change_7d_pct": 238.6419501574511,
+   "implied_value_usd": 1405342,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://precept.templarfi.org",
+   "listed_at": 1793824313
+  },
+  {
+   "name": "GrowiHF",
+   "slug": "growihf",
+   "category": "Yield",
+   "chains": [
+    "Hyperliquid L1",
+    "Hibachi"
+   ],
+   "tvl_usd": 8210283,
+   "change_7d_pct": -2.056327321071862,
+   "implied_value_usd": 1377332,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://hf.growi.fi/",
+   "listed_at": 1741613264
+  },
+  {
+   "name": "Syntetika",
+   "slug": "syntetika",
+   "category": "Risk Curators",
+   "chains": [
+    "Base"
+   ],
+   "tvl_usd": 8735422,
+   "change_7d_pct": -9.133210191844867,
+   "implied_value_usd": 1365889,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://syntetika.io/",
+   "listed_at": 1787173187
+  },
+  {
+   "name": "Mellow Restaking",
+   "slug": "mellow-restaking",
+   "category": "Liquid Restaking",
+   "chains": [
+    "Ethereum",
+    "Binance",
+    "Fraxtal",
+    "Lisk",
+    "Monad"
+   ],
+   "tvl_usd": 8704711,
+   "change_7d_pct": 2.5589210915748026,
+   "implied_value_usd": 1361087,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://mellow.finance/",
+   "listed_at": 1718106253
+  },
+  {
+   "name": "Predict Fun",
+   "slug": "predict-fun",
+   "category": "Prediction Market",
+   "chains": [
+    "Binance",
+    "Blast"
+   ],
+   "tvl_usd": 8649296,
+   "change_7d_pct": 1.2338746903602953,
+   "implied_value_usd": 1352422,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://predict.fun",
+   "listed_at": 1725957058
+  },
+  {
+   "name": "Antarctic",
+   "slug": "antarctic",
+   "category": "Derivatives",
+   "chains": [
+    "Arbitrum"
+   ],
+   "tvl_usd": 8178861,
+   "change_7d_pct": -4.5255623829737885,
+   "implied_value_usd": 1278864,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.antarctic.exchange/",
+   "listed_at": 1763667147
+  },
+  {
+   "name": "TAU Labs",
+   "slug": "tau-labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Flow",
+    "Plasma"
+   ],
+   "tvl_usd": 8145766,
+   "change_7d_pct": 2.575942818913404,
+   "implied_value_usd": 1273689,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.628labs.xyz/",
+   "listed_at": 1765948603
+  },
+  {
+   "name": "SharpByte Capital",
+   "slug": "sharpbyte-capital",
+   "category": "Risk Curators",
+   "chains": [
+    "Monad",
+    "Ethereum",
+    "Fluent"
+   ],
+   "tvl_usd": 7973830,
+   "change_7d_pct": -13.54266401310862,
+   "implied_value_usd": 1246805,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.sharpbyte.xyz/",
+   "listed_at": 1788410915
+  },
+  {
+   "name": "Strata Markets",
+   "slug": "strata-markets",
+   "category": "Yield",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 7218397,
+   "change_7d_pct": -15.97469555285737,
+   "implied_value_usd": 1210936,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://strata.markets",
+   "listed_at": 1760577905
+  },
+  {
+   "name": "Solv Strategies",
+   "slug": "solv-strategies",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Binance",
+    "Avalanche",
+    "Ethereum",
+    "Berachain",
+    "BOB"
+   ],
+   "tvl_usd": 40168878,
+   "change_7d_pct": 4.378405464541601,
+   "implied_value_usd": 1206101,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://solv.finance",
+   "listed_at": 1746523182
+  },
+  {
+   "name": "Set Protocol",
+   "slug": "set-protocol",
+   "category": "Indexes",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 7658981,
+   "change_7d_pct": 1.3339333977217365,
+   "implied_value_usd": 1197574,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "",
+   "listed_at": null
+  },
+  {
+   "name": "BULK",
+   "slug": "bulk",
+   "category": "Derivatives",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 7529418,
+   "change_7d_pct": 2.333072796714575,
+   "implied_value_usd": 1177315,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.bulk.trade/",
+   "listed_at": 1780952157
+  },
+  {
+   "name": "Kamui Finance",
+   "slug": "kamui-finance",
+   "category": "RWA",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 5678798,
+   "change_7d_pct": 28.51445589666659,
+   "implied_value_usd": 1162001,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://kamui.finance",
+   "listed_at": 1789412282
+  },
+  {
+   "name": "Makina",
+   "slug": "makina",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Base"
+   ],
+   "tvl_usd": 35664823,
+   "change_7d_pct": 0.9593162892914506,
+   "implied_value_usd": 1070863,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.makina.finance/",
+   "listed_at": 1762370744
+  },
+  {
+   "name": "StableHodl",
+   "slug": "stablehodl",
+   "category": "Yield",
+   "chains": [
+    "Polygon",
+    "Ethereum",
+    "Binance",
+    "HeLa"
+   ],
+   "tvl_usd": 6360023,
+   "change_7d_pct": 0.008140592112468426,
+   "implied_value_usd": 1066938,
+   "peer_multiple": 0.168,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://stablehodl.com/",
+   "listed_at": 1750697565
+  },
+  {
+   "name": "Flying Tulip ftUSD",
+   "slug": "flying-tulip-ftusd",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum",
+    "Sonic",
+    "Binance"
+   ],
+   "tvl_usd": 3857749,
+   "change_7d_pct": -2.562352355012152,
+   "implied_value_usd": 1047817,
+   "peer_multiple": 0.272,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://flyingtulip.com/",
+   "listed_at": 1777298400
+  },
+  {
+   "name": "TurboFlow Perps",
+   "slug": "turboflow-perps",
+   "category": "Derivatives",
+   "chains": [
+    "Binance",
+    "Solana"
+   ],
+   "tvl_usd": 6654271,
+   "change_7d_pct": 0.45380896774548773,
+   "implied_value_usd": 1040476,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.tf.xyz/",
+   "listed_at": 1762370757
+  },
+  {
+   "name": "Accountable",
+   "slug": "accountable",
+   "category": "Uncollateralized Lending",
+   "chains": [
+    "Monad",
+    "Arbitrum",
+    "Ethereum",
+    "Citrea",
+    "Robinhood Chain",
+    "Pharos"
+   ],
+   "tvl_usd": 6413714,
+   "change_7d_pct": 122.88746149126086,
+   "implied_value_usd": 1002862,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://accountable.capital/",
+   "listed_at": 1764869673
+  },
+  {
+   "name": "Revert Lend",
+   "slug": "revert-lend",
+   "category": "Lending",
+   "chains": [
+    "Base",
+    "Arbitrum",
+    "Ethereum"
+   ],
+   "tvl_usd": 3570928,
+   "change_7d_pct": -66.02295094550433,
+   "implied_value_usd": 1001505,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://revert.finance/#/ref/w6vno3",
+   "listed_at": 1747803327
+  },
+  {
+   "name": "HypurrFi Pooled",
+   "slug": "hypurrfi-pooled",
+   "category": "Lending",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 3415615,
+   "change_7d_pct": -0.7594556169320015,
+   "implied_value_usd": 957946,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://hypurrfi.com/",
+   "listed_at": 1740357778
+  },
+  {
+   "name": "Anthias Labs",
+   "slug": "anthias-labs",
+   "category": "Risk Curators",
+   "chains": [
+    "Base"
+   ],
+   "tvl_usd": 5950732,
+   "change_7d_pct": -6.854533771521702,
+   "implied_value_usd": 930469,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://anthias.xyz",
+   "listed_at": 1778007858
+  },
+  {
+   "name": "Capyfi",
+   "slug": "capyfi",
+   "category": "Lending",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "LaChain Network",
+    "World Chain"
+   ],
+   "tvl_usd": 3317200,
+   "change_7d_pct": 1.4857806475541508,
+   "implied_value_usd": 930344,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://capyfi.com/",
+   "listed_at": 1723836209
+  },
+  {
+   "name": "Aera V2",
+   "slug": "aera-v2",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Base",
+    "Polygon",
+    "Arbitrum"
+   ],
+   "tvl_usd": 30452243,
+   "change_7d_pct": 0.4131807076163625,
+   "implied_value_usd": 914351,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.aera.finance",
+   "listed_at": 1710850850
+  },
+  {
+   "name": "MORE Markets",
+   "slug": "more-markets",
+   "category": "Lending",
+   "chains": [
+    "Flow"
+   ],
+   "tvl_usd": 3220695,
+   "change_7d_pct": 2.03881343459787,
+   "implied_value_usd": 903278,
+   "peer_multiple": 0.28,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://www.more.markets",
+   "listed_at": 1730816643
+  },
+  {
+   "name": "Nucleus",
+   "slug": "nucleus",
+   "category": "Yield Aggregator",
+   "chains": [
+    "Plume Mainnet",
+    "Ethereum",
+    "Arbitrum",
+    "Swellchain"
+   ],
+   "tvl_usd": 5464101,
+   "change_7d_pct": -5.717587611553228,
+   "implied_value_usd": 897922,
+   "peer_multiple": 0.164,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "",
+   "listed_at": 1733926608
+  },
+  {
+   "name": "Plasma Saving Vaults",
+   "slug": "plasma-saving-vaults",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Plasma"
+   ],
+   "tvl_usd": 29547708,
+   "change_7d_pct": -4.694185061745216,
+   "implied_value_usd": 887192,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 150,
+   "farm_gas_usd": 15,
+   "zero_cost_route": true,
+   "url": "https://app.plasma.to/",
+   "listed_at": 1758903918
+  },
+  {
+   "name": "SUBFROST",
+   "slug": "subfrost",
+   "category": "Decentralized BTC",
+   "chains": [
+    "Bitcoin",
+    "Ethereum",
+    "Ripple",
+    "Solana",
+    "Cardano"
+   ],
+   "tvl_usd": 5663134,
+   "change_7d_pct": 4.244123192718234,
+   "implied_value_usd": 885499,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://app.subfrost.io/",
+   "listed_at": 1785338211
+  },
+  {
+   "name": "Nawa Protocol",
+   "slug": "nawa-protocol",
+   "category": "RWA",
+   "chains": [
+    "ZIGChain",
+    "Ethereum",
+    "CORE"
+   ],
+   "tvl_usd": 3940278,
+   "change_7d_pct": -0.9585228529371506,
+   "implied_value_usd": 806264,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://nawa.finance/",
+   "listed_at": 1745590867
+  },
+  {
+   "name": "Legion",
+   "slug": "legion",
+   "category": "Launchpad",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 5139872,
+   "change_7d_pct": 30.18401948646337,
+   "implied_value_usd": 803681,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://legion.cc",
+   "listed_at": 1759188237
+  },
+  {
+   "name": "Loopscale Curation",
+   "slug": "loopscale-curation",
+   "category": "Risk Curators",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 5069675,
+   "change_7d_pct": -1.0372816918972205,
+   "implied_value_usd": 792705,
+   "peer_multiple": 0.156,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://loop.sl",
+   "listed_at": 1790786595
+  },
+  {
+   "name": "eva Markets",
+   "slug": "eva-markets",
+   "category": "RWA",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 3673762,
+   "change_7d_pct": -0.5465981062809533,
+   "implied_value_usd": 751729,
+   "peer_multiple": 0.205,
+   "farm_capital_usd": 500,
+   "farm_gas_usd": 60,
+   "zero_cost_route": false,
+   "url": "https://www.eva.markets",
+   "listed_at": 1777136758
+  },
+  {
+   "name": "Felix Vaults",
+   "slug": "felix-vaults",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Hyperliquid L1"
+   ],
+   "tvl_usd": 24942270,
+   "change_7d_pct": -1.1821760005306317,
+   "implied_value_usd": 748910,
+   "peer_multiple": 0.03,
+   "farm_capital_usd": 50,
+   "farm_gas_usd": 3,
+   "zero_cost_route": true,
+   "url": "https://www.usefelix.xyz?ref=4BF702FF",
+   "listed_at": 1748421637
+  }
+ ]
+}
