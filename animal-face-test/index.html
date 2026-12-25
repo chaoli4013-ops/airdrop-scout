@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你是哪种动物系长相？娱乐测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#fff6ec,#ffe9f0);color:#3a2b2b;min-height:100vh}
+.wrap{max-width:520px;margin:0 auto;padding:24px 18px 48px}
+.card{background:#fff;border-radius:24px;padding:28px 22px;box-shadow:0 10px 30px rgba(200,120,120,.15)}
+h1{font-size:26px;margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:#9a7b7b;font-size:14px;margin-bottom:20px}
+.bar{height:8px;background:#f3e2e2;border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#ffb26b,#ff7d9c);width:0;transition:.3s}
+.q{font-size:19px;font-weight:600;margin:10px 0 16px;line-height:1.5}
+.opt{display:block;width:100%;text-align:left;border:2px solid #f3e2e2;background:#fffaf7;border-radius:16px;padding:14px 16px;margin:10px 0;font-size:16px;cursor:pointer}
+.btn{display:block;width:100%;border:0;border-radius:99px;padding:15px;font-size:17px;font-weight:700;color:#fff;background:linear-gradient(90deg,#ffb26b,#ff7d9c);cursor:pointer;margin-top:14px}
+.btn.ghost{background:#fff;color:#e05a7a;border:2px solid #ffc4d3}
+.emoji{font-size:84px;text-align:center;line-height:1.2}
+.rname{text-align:center;font-size:30px;font-weight:800;margin:4px 0}
+.tag{text-align:center;color:#e05a7a;font-weight:600;margin-bottom:14px}
+.desc{line-height:1.8;font-size:16px}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.traits span{background:#fff0f4;color:#c24a68;border-radius:99px;padding:6px 14px;font-size:14px}
+.note{text-align:center;color:#b39a9a;font-size:12px;margin-top:18px;line-height:1.7}
+canvas{display:none}
+</style></head><body><div class="wrap"><div class="card" id="app"></div>
+<p class="note">本测试为娱乐向趣味测试，结果仅供好玩参考，不代表任何科学结论。<br>无需上传照片，答题即可生成结果。</p></div>
+<canvas id="poster" width="900" height="1200"></canvas>
+<script>
+const TYPES={
+dog:{e:"🐶",n:"犬系",t:"阳光治愈型",d:"你的五官给人明亮亲切的第一印象，笑起来感染力很强，是朋友圈里的气氛担当。眉眼舒展、亲和力拉满，越看越耐看，属于越相处越喜欢的类型。",k:["亲和力强","笑容治愈","元气满满"]},
+rabbit:{e:"🐰",n:"兔系",t:"软萌清新型",d:"你的长相偏清新柔和，眼睛灵动、气质干净，自带一点无辜感。不需要浓妆，素颜或淡妆反而最出挑，是很招人保护欲的类型。",k:["清新干净","眼神灵动","淡妆天菜"]},
+cat:{e:"🐱",n:"猫系",t:"高冷精致型",d:"你的五官立体精致，眼神里带一点疏离感，不笑的时候气场十足，笑起来又有反差萌。拍照很上镜，属于越品越有味道的类型。",k:["精致立体","反差感","上镜脸"]},
+fox:{e:"🦊",n:"狐狸系",t:"明艳魅惑型",d:"你的眉眼偏细长上扬，自带一点妩媚感，站在人群里很容易被注意到。适合明艳一点的妆容和穿搭，气场和女人味都在线。",k:["眉眼妩媚","存在感强","明艳大方"]},
+squirrel:{e:"🐿️",n:"松鼠系",t:"活泼灵动型",d:"你的脸型偏圆润饱满，表情丰富、反应快，给人机灵可爱的感觉。动态比静态更好看，视频和实况照片是你的主场。",k:["表情丰富","机灵可爱","动态好看"]},
+hamster:{e:"🐹",n:"仓鼠系",t:"软乎乎治愈型",d:"你的脸颊饱满、线条柔和，看起来软软糯糯，很有亲和力。属于长辈和朋友都喜欢的长相，笑起来特别有治愈感。",k:["软萌治愈","亲和力","耐看型"]},
+deer:{e:"🦌",n:"鹿系",t:"清冷仙气型",d:"你的五官清秀、脖颈线条好看，气质偏清冷干净，自带一点仙气。不适合浓妆艳抹，越简单越高级，是氛围感美人。",k:["清冷干净","氛围感","高级感"]},
+panda:{e:"🐼",n:"熊猫系",t:"憨厚福气型",d:"你的长相圆润有福气，眼神温和，看起来很好相处、没有攻击性。是朋友里最让人安心的一挂，越老越有气质。",k:["福气脸","温和好相处","安心感"]},
+ferret:{e:"🦦",n:"雪貂系",t:"小众个性型",d:"你的五官有自己的辨识度，不是千篇一律的网红脸，越看越有记忆点。适合走个性路线，风格对了会非常出彩。",k:["辨识度高","小众高级","风格独特"]},
+koala:{e:"🐨",n:"考拉系",t:"慵懒松弛型",d:"你的气质松弛慵懒，五官舒展不紧绷，给人很舒服的感觉。不用刻意打扮，随意状态反而最有魅力，是耐看的松弛感长相。",k:["松弛感","舒展耐看","舒服气质"]}
+};
+const QS=[
+{q:"朋友第一次见你，最常夸你哪一点？",o:[["笑起来很好看","dog"],["眼睛很灵","rabbit"],["五官很精致","cat"],["很有气场","fox"]]},
+{q:"你的脸型更接近哪种？",o:[["圆润饱满","hamster"],["小巧清秀","deer"],["线条分明","cat"],["脸颊肉肉的","squirrel"]]},
+{q:"你的眼神给人的感觉是？",o:[["温和无辜","rabbit"],["有点高冷","cat"],["妩媚勾人","fox"],["清澈干净","deer"]]},
+{q:"你最适合哪种妆容？",o:[["淡妆/伪素颜","rabbit"],["明艳大红唇","fox"],["清冷裸妆","deer"],["元气腮红妆","dog"]]},
+{q:"拍照时你更像哪种状态？",o:[["大笑最出片","dog"],["不笑更有氛围","cat"],["表情包本包","squirrel"],["随意抓拍最好看","koala"]]},
+{q:"你的气质关键词是？",o:[["治愈","hamster"],["仙气","deer"],["个性","ferret"],["福气","panda"]]},
+{q:"眉毛的形状偏向？",o:[["平眉温柔","panda"],["上扬细眉","fox"],["自然野生眉","koala"],["弯弯的月牙眉","rabbit"]]},
+{q:"别人说你看起来？",o:[["很好相处","dog"],["不好接近但很美","cat"],["软软糯糯","hamster"],["很有辨识度","ferret"]]},
+{q:"你最想走的风格路线？",o:[["甜美可爱","squirrel"],["清冷高级","deer"],["明艳大方","fox"],["慵懒松弛","koala"]]},
+{q:"选一个最像你的形容词",o:[["元气","dog"],["软萌","rabbit"],["精致","cat"],["憨厚","panda"]]}
+];
+let i=0,score={};
+const app=document.getElementById('app');
+function start(){i=0;score={};render()}
+function render(){
+ if(i>=QS.length)return result();
+ const q=QS[i];
+ app.innerHTML='<h1>你是哪种动物系长相？</h1><div class="sub">10道题 · 1分钟测出你的本命脸型</div><div class="bar"><i style="width:'+(i/QS.length*100)+'%"></i></div><div class="q">'+(i+1)+'. '+q.q+'</div>'+
+ q.o.map(function(o){return '<button class="opt" onclick="pick(\''+o[1]+'\')">'+o[0]+'</button>'}).join('');
+}
+function pick(t){score[t]=(score[t]||0)+1;i++;render()}
+let finalType=null;
+function result(){
+ finalType=Object.entries(score).sort(function(a,b){return b[1]-a[1]})[0][0];
+ const t=TYPES[finalType];
+ app.innerHTML='<div class="emoji">'+t.e+'</div><div class="rname">你是'+t.n+'长相</div><div class="tag">'+t.t+'</div><p class="desc">'+t.d+'</p><div class="traits">'+t.k.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div><button class="btn" onclick="savePoster()">保存结果海报</button><button class="btn ghost" onclick="start()">再测一次</button>';
+}
+function savePoster(){
+ const t=TYPES[finalType],c=document.getElementById('poster'),x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,0,1200);g.addColorStop(0,'#fff6ec');g.addColorStop(1,'#ffe0ea');
+ x.fillStyle=g;x.fillRect(0,0,900,1200);
+ x.fillStyle='#fff';rr(x,60,60,780,1080,48);x.fill();
+ x.textAlign='center';x.font='200px serif';x.fillText(t.e,450,380);
+ x.fillStyle='#3a2b2b';x.font='bold 72px sans-serif';x.fillText('我是'+t.n+'长相',450,520);
+ x.fillStyle='#e05a7a';x.font='bold 42px sans-serif';x.fillText(t.t,450,600);
+ x.fillStyle='#5a4444';x.font='36px sans-serif';wrap(x,t.d,450,690,680,56);
+ x.fillStyle='#b39a9a';x.font='28px sans-serif';x.fillText('动物系长相娱乐测试 · 结果仅供好玩',450,1060);
+ const a=document.createElement('a');a.download='动物系长相-'+t.n+'.png';a.href=c.toDataURL('image/png');a.click();
+}
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function wrap(x,text,cx,y,maxW,lh){let line='';for(const ch of text){if(x.measureText(line+ch).width>maxW){x.fillText(line,cx,y);line=ch;y+=lh}else line+=ch}x.fillText(line,cx,y)}
+start();
+</script></body></html>
