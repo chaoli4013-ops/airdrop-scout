@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>你的打工人疲惫值多少？·娱乐测试</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:linear-gradient(160deg,#eef4ff,#dbeafe);color:#33302e;min-height:100vh}
+.wrap{max-width:520px;margin:0 auto;padding:24px 18px 48px}
+.card{background:#fff;border-radius:24px;padding:28px 22px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+h1{font-size:26px;margin:0 0 8px;text-align:center}
+.sub{text-align:center;color:#8a7f7a;font-size:14px;margin-bottom:20px}
+.bar{height:8px;background:#f0e6e2;border-radius:99px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,#7db4ff,#2563eb);width:0;transition:.3s}
+.q{font-size:19px;font-weight:600;margin:10px 0 16px;line-height:1.5}
+.opt{display:block;width:100%;text-align:left;border:2px solid #f0e6e2;background:#fffaf7;border-radius:16px;padding:14px 16px;margin:10px 0;font-size:16px;cursor:pointer}
+.btn{display:block;width:100%;border:0;border-radius:99px;padding:15px;font-size:17px;font-weight:700;color:#fff;background:linear-gradient(90deg,#7db4ff,#2563eb);cursor:pointer;margin-top:14px}
+.btn.ghost{background:#fff;color:#2563eb;border:2px solid #7db4ff}
+.emoji{font-size:84px;text-align:center;line-height:1.2}
+.rname{text-align:center;font-size:30px;font-weight:800;margin:4px 0}
+.tag{text-align:center;color:#2563eb;font-weight:600;margin-bottom:14px}
+.desc{line-height:1.8;font-size:16px}
+.traits{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.traits span{background:#dbeafe;color:#2563eb;border-radius:99px;padding:6px 14px;font-size:14px}
+.note{text-align:center;color:#b0a39d;font-size:12px;margin-top:18px;line-height:1.7}
+canvas{display:none}
+</style></head><body><div class="wrap"><div class="card" id="app"></div>
+<p class="note">本测试为娱乐向趣味测试，结果仅供好玩参考，不代表任何科学或心理诊断结论。<br>无需上传照片，答题即可生成结果。</p></div>
+<canvas id="poster" width="900" height="1200"></canvas>
+<script>
+const TYPES={"full": {"e": "🪫", "n": "电量告急", "t": "疲惫值100%", "d": "你已经累到靠咖啡和意志力硬撑了。先睡个好觉、吃顿好的，工作永远做不完，身体才是自己的。", "k": ["急需休假", "咖啡续命", "靠意志力"]}, "high": {"e": "😮‍💨", "n": "重度疲惫", "t": "疲惫值80%", "d": "每天下班只想躺平，周末用来回血。你不是懒，是真的累了，记得给自己留一点喘气的时间。", "k": ["下班躺平", "周末回血", "想请假"]}, "mid": {"e": "😐", "n": "中度疲惫", "t": "疲惫值55%", "d": "累但还能扛，摸鱼和奶茶是你的充电方式。状态在及格线以上，注意别把弦绷太紧。", "k": ["摸鱼充电", "奶茶续命", "还能扛"]}, "low": {"e": "😌", "n": "轻度疲惫", "t": "疲惫值30%", "d": "工作节奏在你的掌控里，累了能及时调整。是打工人里少有的松弛派，继续保持。", "k": ["节奏可控", "松弛感", "会休息"]}, "zero": {"e": "🔋", "n": "电量满格", "t": "疲惫值5%", "d": "你状态好得不像打工人，要么工作顺心要么心态无敌。把你的回血秘诀分享给同事吧。", "k": ["状态拉满", "心态无敌", "回血达人"]}, "boss": {"e": "👔", "n": "天选打工人", "t": "越忙越来劲", "d": "你居然越忙越有劲，成就感就是你的充电宝。但也别忘了休息，机器都要保养。", "k": ["越忙越嗨", "成就感驱动", "卷王本王"]}};
+const QS=[{"q": "周一早上醒来第一反应？", "o": [["想请假", "full"], ["叹气起床", "high"], ["正常洗漱出门", "mid"], ["元气满满", "zero"]]}, {"q": "下班到家你会？", "o": [["瘫着刷手机到半夜", "full"], ["躺平不动", "high"], ["做饭/运动", "low"], ["继续学习充电", "boss"]]}, {"q": "一天喝几杯咖啡/奶茶？", "o": [["3杯以上续命", "full"], ["2杯", "high"], ["1杯", "mid"], ["不喝，白开水", "zero"]]}, {"q": "看到工作群消息弹出？", "o": [["心跳加速", "full"], ["假装没看见", "high"], ["看情况回复", "mid"], ["秒回处理", "boss"]]}, {"q": "周末你通常？", "o": [["睡两天回血", "high"], ["宅家追剧", "mid"], ["出去玩", "low"], ["加班/学习", "boss"]]}, {"q": "最近一次真正休息是？", "o": [["想不起来了", "full"], ["上个月", "high"], ["上周", "mid"], ["每天都休息得好", "zero"]]}, {"q": "开会时你的状态？", "o": [["强撑眼皮", "full"], ["神游天外", "high"], ["认真听重点", "mid"], ["积极发言", "boss"]]}, {"q": "工资到账那天？", "o": [["瞬间回血一半", "mid"], ["开心一小时", "high"], ["没感觉", "full"], ["规划怎么增值", "boss"]]}, {"q": "同事说你看起来很累？", "o": [["经常被说", "full"], ["偶尔", "high"], ["很少", "low"], ["从不，都说我精神", "zero"]]}, {"q": "用一句话形容你的打工状态", "o": [["活着就好", "full"], ["累并坚持着", "high"], ["还行，能扛", "mid"], ["干劲十足", "boss"]]}];
+let i=0,score={};
+const app=document.getElementById('app');
+function start(){i=0;score={};render()}
+function render(){
+ if(i>=QS.length)return result();
+ const q=QS[i];
+ app.innerHTML='<h1>你的疲惫值爆表了吗？</h1><div class="sub">10道题 · 1分钟出结果</div><div class="bar"><i style="width:'+(i/QS.length*100)+'%"></i></div><div class="q">'+(i+1)+'. '+q.q+'</div>'+
+ q.o.map(function(o){return '<button class="opt" onclick="pick(\''+o[1]+'\')">'+o[0]+'</button>'}).join('');
+}
+function pick(t){score[t]=(score[t]||0)+1;i++;render()}
+let finalType=null;
+function result(){
+ finalType=Object.entries(score).sort(function(a,b){return b[1]-a[1]})[0][0];
+ const t=TYPES[finalType];
+ app.innerHTML='<div class="emoji">'+t.e+'</div><div class="rname">'+t.n+'</div><div class="tag">'+t.t+'</div><p class="desc">'+t.d+'</p><div class="traits">'+t.k.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div><button class="btn" onclick="savePoster()">保存结果海报</button><button class="btn ghost" onclick="start()">再测一次</button>';
+}
+function savePoster(){
+ const t=TYPES[finalType],c=document.getElementById('poster'),x=c.getContext('2d');
+ const g=x.createLinearGradient(0,0,0,1200);g.addColorStop(0,'#eef4ff');g.addColorStop(1,'#dbeafe');
+ x.fillStyle=g;x.fillRect(0,0,900,1200);
+ x.fillStyle='#fff';rr(x,60,60,780,1080,48);x.fill();
+ x.textAlign='center';x.font='200px serif';x.fillText(t.e,450,380);
+ x.fillStyle='#33302e';x.font='bold 64px sans-serif';x.fillText(t.n,450,520);
+ x.fillStyle='#2563eb';x.font='bold 42px sans-serif';x.fillText(t.t,450,600);
+ x.fillStyle='#5a4f4a';x.font='36px sans-serif';wrap(x,t.d,450,690,680,56);
+ x.fillStyle='#b0a39d';x.font='28px sans-serif';x.fillText('打工人疲惫值娱乐测试 · 结果仅供好玩',450,1060);
+ const a=document.createElement('a');a.download='疲惫值测试-'+t.n+'.png';a.href=c.toDataURL('image/png');a.click();
+}
+function rr(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function wrap(x,text,cx,y,maxW,lh){let line='';for(const ch of text){if(x.measureText(line+ch).width>maxW){x.fillText(line,cx,y);line=ch;y+=lh}else line+=ch}x.fillText(line,cx,y)}
+start();
+</script></body></html>
